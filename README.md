@@ -1,0 +1,2 @@
+# loyhalar
+kichik_loyhalar
